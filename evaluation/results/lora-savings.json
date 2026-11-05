@@ -1,0 +1,9 @@
+{
+  "id": "lora-savings",
+  "question": "Research the original paper arXiv:2106.09685. Relative to GPT-3 175B fine-tuned with Adam, what trainable-parameter and GPU-memory reductions does the LoRA abstract report? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+  "stages": {},
+  "completed": false,
+  "error_type": "HTTPStatusError",
+  "http_status": 429,
+  "seconds": 7.04
+}

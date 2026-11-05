@@ -1,0 +1,9 @@
+{
+  "id": "lora-mechanism",
+  "question": "Research the original paper arXiv:2106.09685. In the original LoRA method, what happens to pretrained weights and what parameters are trained? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+  "stages": {},
+  "completed": false,
+  "error_type": "HTTPStatusError",
+  "http_status": 429,
+  "seconds": 6.42
+}

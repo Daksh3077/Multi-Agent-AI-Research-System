@@ -1,0 +1,7 @@
+{
+  "status": 429,
+  "retry_after": null,
+  "probe": "single request after stopping batch and cooldown",
+  "type": "rate_limited",
+  "code": "1300"
+}

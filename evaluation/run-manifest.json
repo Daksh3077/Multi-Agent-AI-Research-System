@@ -1,0 +1,13 @@
+{
+  "cases_sha256": "2aae856309cb89ebc1baf81f0d03224c04fea7374327c9225ad06841f87597f8",
+  "source_sha256": {
+    "app.py": "a5413f54e41020be5ba1d482f9e35d696ca616e1290ac6c9a5bba17e89febbd4",
+    "pipeline.py": "41a74131a9bc7672dfc6f808ae256ad934daaa350d0de306fcdf290e8fc22a40",
+    "agents.py": "fc97ed198a37fd42eee9bb0af6a6ae8a4a498cb9e513cfd39162ceb7ffc641af",
+    "tools.py": "47660c9c10074e50f132d68da5a5837c25355a21ef941de309cae957e921a39a"
+  },
+  "model": "mistral-medium-3-5",
+  "temperature": 0,
+  "workers": 2,
+  "attempt_policy": "One pipeline attempt per prompt; SDK internal retries unchanged; 300 second timeout; existing outputs never rerun."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "rag-retrieval",
+  "question": "Research the original paper arXiv:2005.11401. How do the original RAG paper's two formulations differ in their use of retrieved passages? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+  "stages": {},
+  "completed": false,
+  "error_type": "HTTPStatusError",
+  "http_status": 429,
+  "seconds": 4.61
+}

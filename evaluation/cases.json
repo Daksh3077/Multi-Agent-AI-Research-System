@@ -1,0 +1,187 @@
+{
+  "design": "Convenience sample: 20 prompts, 10 AI papers, 40 reference facts. No answer tuning. Not a general accuracy benchmark; two prompts per paper are correlated.",
+  "created_date": "2026-11-06",
+  "grading": "Each reference fact: correct, incorrect, or missing/unverifiable. Score correct/40 including failed attempts. Check final reports against reference sources; do not use critic scores. Agent-reviewed, not human-validated.",
+  "cases": [
+    {
+      "id": "rag-memory",
+      "source": "https://arxiv.org/abs/2005.11401",
+      "question": "Research the original paper arXiv:2005.11401. In the original RAG paper, what forms do the parametric and non-parametric memories take? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "The parametric component is a pretrained sequence-to-sequence model.",
+        "The non-parametric component is a dense vector index of Wikipedia."
+      ]
+    },
+    {
+      "id": "rag-retrieval",
+      "source": "https://arxiv.org/abs/2005.11401",
+      "question": "Research the original paper arXiv:2005.11401. How do the original RAG paper's two formulations differ in their use of retrieved passages? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "One formulation uses the same passages for the whole output sequence.",
+        "The other can use different passages for different output tokens."
+      ]
+    },
+    {
+      "id": "transformer-design",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "question": "Research the original paper arXiv:1706.03762. What architecture does Attention Is All You Need introduce, and which mechanisms does it remove? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "The architecture is the Transformer, based on attention.",
+        "It dispenses with both recurrence and convolution."
+      ]
+    },
+    {
+      "id": "transformer-results",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "question": "Research the original paper arXiv:1706.03762. What English-to-German and English-to-French BLEU results does the original Transformer paper report on WMT 2014? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "English-to-German: 28.4 BLEU.",
+        "English-to-French: 41.8 BLEU."
+      ]
+    },
+    {
+      "id": "bert-design",
+      "source": "https://arxiv.org/abs/1810.04805",
+      "question": "Research the original paper arXiv:1810.04805. What does BERT stand for, and how does it condition on context during pretraining? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Bidirectional Encoder Representations from Transformers.",
+        "It jointly conditions on left and right context in all layers."
+      ]
+    },
+    {
+      "id": "bert-results",
+      "source": "https://arxiv.org/abs/1810.04805",
+      "question": "Research the original paper arXiv:1810.04805. What GLUE score and MultiNLI accuracy are reported in the BERT paper's abstract? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "GLUE score: 80.5%.",
+        "MultiNLI accuracy: 86.7%."
+      ]
+    },
+    {
+      "id": "gpt3-size",
+      "source": "https://arxiv.org/abs/2005.14165",
+      "question": "Research the original paper arXiv:2005.14165. What is the model type and parameter count of GPT-3 in Language Models are Few-Shot Learners? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "It is autoregressive.",
+        "It has 175 billion parameters."
+      ]
+    },
+    {
+      "id": "gpt3-adaptation",
+      "source": "https://arxiv.org/abs/2005.14165",
+      "question": "Research the original paper arXiv:2005.14165. How are tasks supplied to GPT-3 in the original few-shot evaluation, and are weights updated? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Tasks and few-shot examples are supplied through text interaction.",
+        "No gradient updates or task-specific fine-tuning are performed during evaluation."
+      ]
+    },
+    {
+      "id": "lora-mechanism",
+      "source": "https://arxiv.org/abs/2106.09685",
+      "question": "Research the original paper arXiv:2106.09685. In the original LoRA method, what happens to pretrained weights and what parameters are trained? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Pretrained model weights are frozen.",
+        "Trainable low-rank decomposition matrices are introduced."
+      ]
+    },
+    {
+      "id": "lora-savings",
+      "source": "https://arxiv.org/abs/2106.09685",
+      "question": "Research the original paper arXiv:2106.09685. Relative to GPT-3 175B fine-tuned with Adam, what trainable-parameter and GPU-memory reductions does the LoRA abstract report? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Trainable parameters reduced by 10,000 times.",
+        "GPU memory requirement reduced by 3 times."
+      ]
+    },
+    {
+      "id": "qlora-capacity",
+      "source": "https://arxiv.org/abs/2305.14314",
+      "question": "Research the original paper arXiv:2305.14314. What model size and single-GPU memory capacity does the QLoRA abstract claim it can fine-tune? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "A 65-billion-parameter model.",
+        "A single GPU with 48 GB memory."
+      ]
+    },
+    {
+      "id": "qlora-quantization",
+      "source": "https://arxiv.org/abs/2305.14314",
+      "question": "Research the original paper arXiv:2305.14314. Explain the roles of double quantization and paged optimizers in QLoRA. Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Double quantization quantizes the quantization constants.",
+        "Paged optimizers manage memory spikes."
+      ]
+    },
+    {
+      "id": "flash-mechanism",
+      "source": "https://arxiv.org/abs/2205.14135",
+      "question": "Research the original paper arXiv:2205.14135. Is original FlashAttention exact or approximate, and what GPU memory traffic does it reduce? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "The core FlashAttention algorithm computes exact attention.",
+        "Tiling reduces reads/writes between HBM and on-chip SRAM."
+      ]
+    },
+    {
+      "id": "flash-results",
+      "source": "https://arxiv.org/abs/2205.14135",
+      "question": "Research the original paper arXiv:2205.14135. What GPT-2 training speedup and Path-X accuracy are reported in the original FlashAttention abstract? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "GPT-2 training speedup: 3 times at sequence length 1K.",
+        "Path-X accuracy: 61.4% at sequence length 16K."
+      ]
+    },
+    {
+      "id": "vit-input",
+      "source": "https://arxiv.org/abs/2010.11929",
+      "question": "Research the original paper arXiv:2010.11929. What does the Vision Transformer paper feed into its Transformer, and does the proposed pure architecture require CNNs? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Sequences of image patches.",
+        "The pure Transformer architecture does not require convolutional networks."
+      ]
+    },
+    {
+      "id": "vit-transfer",
+      "source": "https://arxiv.org/abs/2010.11929",
+      "question": "Research the original paper arXiv:2010.11929. Describe the pretraining and downstream task setup of the original Vision Transformer abstract. Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Pretraining uses large amounts of data.",
+        "It transfers to image recognition/classification benchmarks such as ImageNet, CIFAR-100 or VTAB."
+      ]
+    },
+    {
+      "id": "clip-training",
+      "source": "https://arxiv.org/abs/2103.00020",
+      "question": "Research the original paper arXiv:2103.00020. What training task and dataset size are described in the CLIP paper Learning Transferable Visual Models From Natural Language Supervision? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Predict which caption matches which image.",
+        "400 million image-text pairs collected from the internet."
+      ]
+    },
+    {
+      "id": "clip-transfer",
+      "source": "https://arxiv.org/abs/2103.00020",
+      "question": "Research the original paper arXiv:2103.00020. How does the CLIP paper specify visual concepts for transfer, and does its ImageNet zero-shot result use ImageNet training examples? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Natural language describes or references visual concepts.",
+        "The reported zero-shot ImageNet result uses none of ImageNet's 1.28 million training examples."
+      ]
+    },
+    {
+      "id": "dpr-design",
+      "source": "https://arxiv.org/abs/2004.04906",
+      "question": "Research the original paper arXiv:2004.04906. What type of representation and encoder framework does Dense Passage Retrieval use? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Dense vector representations.",
+        "A dual-encoder framework."
+      ]
+    },
+    {
+      "id": "dpr-results",
+      "source": "https://arxiv.org/abs/2004.04906",
+      "question": "Research the original paper arXiv:2004.04906. What retrieval metric and absolute improvement over Lucene-BM25 does the DPR abstract report? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+      "expected_facts": [
+        "Top-20 passage retrieval accuracy.",
+        "An absolute improvement of 9 to 19 percentage points."
+      ]
+    }
+  ]
+}

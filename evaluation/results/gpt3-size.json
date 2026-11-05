@@ -1,0 +1,9 @@
+{
+  "id": "gpt3-size",
+  "question": "Research the original paper arXiv:2005.14165. What is the model type and parameter count of GPT-3 in Language Models are Few-Shot Learners? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+  "stages": {},
+  "completed": false,
+  "error_type": "HTTPStatusError",
+  "http_status": 429,
+  "seconds": 3.16
+}

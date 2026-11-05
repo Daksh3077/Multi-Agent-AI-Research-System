@@ -1,0 +1,10 @@
+{
+  "mode": "real browser, no model calls",
+  "checks": {
+    "desktop_load": true,
+    "blank_input_validation": true,
+    "primary_button_text_contrast": 11.54,
+    "mobile_no_overflow": true,
+    "no_javascript_errors": true
+  }
+}

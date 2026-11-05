@@ -1,0 +1,9 @@
+{
+  "id": "bert-results",
+  "question": "Research the original paper arXiv:1810.04805. What GLUE score and MultiNLI accuracy are reported in the BERT paper's abstract? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+  "stages": {},
+  "completed": false,
+  "error_type": "HTTPStatusError",
+  "http_status": 429,
+  "seconds": 3.13
+}

@@ -1,0 +1,9 @@
+{
+  "id": "transformer-results",
+  "question": "Research the original paper arXiv:1706.03762. What English-to-German and English-to-French BLEU results does the original Transformer paper report on WMT 2014? Focus on the original paper, not later variants; cite sources and state if evidence is unavailable.",
+  "stages": {},
+  "completed": false,
+  "error_type": "HTTPStatusError",
+  "http_status": 429,
+  "seconds": 3.16
+}
